@@ -11,7 +11,7 @@ change it here too.
 
 > A promotion lifts sales. That is not the same as paying for itself.
 >
-> I analysed 77,580 retail promotions across 1,115 stores and three years of daily sales.
+> I analysed 77,580 retail promotions across 1,115 stores and 942 days of daily sales (Jan 2013 – Jul 2015).
 >
 > Sales rose during 99.7% of them — a median +40% above a fair baseline. So "sales went up" tells you almost nothing.
 >
