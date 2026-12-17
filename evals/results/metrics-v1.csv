@@ -1,0 +1,38 @@
+metric,value,denominator,notes
+rows,1017209,,store-day rows loaded
+stores,1115,,unique stores
+days,942,,unique dates
+date_min,2013-01-01,,
+date_max,2015-07-31,,
+open_zero_sales,54,,open days with non-positive sales (excluded)
+holiday_rows,31050,,state holiday rows (excluded from candidates)
+promo_runs,77580,,"contiguous promo runs, >=2 days"
+events_with_uplift,77425,,promo days vs baseline computable
+events_with_dip,64743,,clean post-promo window measurable
+events_insufficient,155,,no usable baseline
+placebo_n,5000,,non-promo days used to measure baseline error
+placebo_mape,0.08578252366020378,,mean absolute % error of baseline on non-promo days
+placebo_median_abs_error,0.052454180814381524,,
+placebo_p90_abs_error,0.1953936185076392,,
+placebo_bias,0.01700363830465568,,positive = baseline under-predicts
+uplift_median,0.4035471396186158,,median in-promo uplift vs baseline
+uplift_p25,0.2891622860977519,,
+uplift_p75,0.5363658590539172,,
+share_uplift_positive,0.9966160800774944,,naive read: sales went up
+dip_median,0.003748870822041554,,median post-promo dip (negative = dip)
+share_dip_negative,0.47396629751478925,,share of events with a measurable dip
+net_median,0.40587995100040836,,promo + post window net vs promo baseline
+net_mean,0.44962725849861196,,
+share_net_positive,0.9906090233693218,,
+verdict_paid_back,7,64743,at 20% discount / 30% margin
+verdict_broke_even,109,64743,
+verdict_did_not_pay_back,64627,64743,
+verdict_paid_back_share,0.00010811979673478214,,
+naive_positive_n,64573,64743,events where in-promo sales rose
+naive_false_positives,64566,64573,naive-positive events that did not pay back at reference
+naive_false_positive_rate,0.9998915955585151,,share of naive approvals that failed payback
+breakeven_margin_median_at_20pct_discount,0.6900067219359176,,gross margin needed to break even
+max_discount_median_at_30pct_margin,0.08661051408655243,,largest average discount that still pays back
+share_breaks_even_below_10pct_discount,0.3275566470506464,,events that pay back at 30% margin if discount <= 10%
+grid_paid_back_share_mean,0.045760159399471756,,mean share of 20 discount x margin cells that pay back
+grid_paid_back_share_zero,0.5580217166334585,,events that never pay back on any assumption
