@@ -144,7 +144,7 @@ with st.expander("Show the working", expanded=True):
             },
             index=[f"Discount {int(d*100)}%" for d in disc_grid],
         )
-        st.dataframe(grid, use_container_width=True)
+        st.dataframe(grid, width="stretch")
 
 st.divider()
 st.caption(
